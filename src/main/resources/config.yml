@@ -1,0 +1,21 @@
+# Cara musik terdengar:
+#   personal = hanya player yang memutar lagu yang mendengar (antrean masing-masing)
+#   nearby   = suara keluar dari posisi player, orang di sekitarnya ikut dengar
+#   global   = satu antrean untuk seluruh server, seperti bot Discord
+mode: personal
+
+# Jarak dengar (blok) untuk mode nearby
+nearby-distance: 32
+
+# Lokasi program. Isi path lengkap jika tidak ada di PATH, contoh: /home/container/bin/yt-dlp
+yt-dlp-path: yt-dlp
+ffmpeg-path: ffmpeg
+
+# Argumen tambahan untuk yt-dlp, contoh: ["--cookies", "/path/cookies.txt"]
+yt-dlp-extra-args: []
+
+default-volume: 50          # 0 - 100
+default-autoplay: false
+max-duration-seconds: 900   # batas durasi lagu YouTube
+max-queue: 50
+cache-max-mb: 1000          # cache lagu lama dihapus saat melebihi batas ini

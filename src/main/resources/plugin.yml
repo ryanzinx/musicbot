@@ -1,0 +1,23 @@
+name: MusicBot
+version: '1.0.0'
+main: id.musicbot.MusicPlugin
+api-version: '1.21'
+description: Putar musik dari YouTube atau file lokal lewat Simple Voice Chat
+depend: [voicechat]
+
+commands:
+  music:
+    description: Perintah musik
+    usage: /music help
+    aliases: [musik]
+
+permissions:
+  music.use:
+    description: Memakai perintah musik
+    default: true
+  music.dj:
+    description: Mengontrol musik pada mode global (skip, stop, pause, dll)
+    default: op
+  music.admin:
+    description: Download, hapus lagu, reload
+    default: op
